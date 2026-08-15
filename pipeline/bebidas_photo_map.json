@@ -1,0 +1,289 @@
+{
+ "0": {
+  "key": "COCONUT LIMEADE",
+  "query": "coconut water glass",
+  "file": "00_COCONUT_LIMEADE.jpg",
+  "title": "File:Coconut with it's water.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "1": {
+  "key": "SUNRISE ORANGE ICED TEA",
+  "query": "orange iced tea glass",
+  "file": "01_SUNRISE_ORANGE_ICED_TEA.jpg",
+  "title": "File:Glass of Iced Tea.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "2": {
+  "key": "PINEAPPLE PARADISE TEA",
+  "query": "pineapple iced tea drink",
+  "file": "02_PINEAPPLE_PARADISE_TEA.jpg",
+  "title": "File:Iced tea with ice cubes.jpg",
+  "license": "CC BY-SA 2.5"
+ },
+ "3": {
+  "key": "SPANISH ICED TEA",
+  "query": "black iced tea glass ice cubes",
+  "file": "03_SPANISH_ICED_TEA.jpg",
+  "title": "File:Glass of Iced Tea.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "4": {
+  "key": "JAMAICA CITRUS ICED TEA",
+  "query": "hibiscus tea glass",
+  "file": "04_JAMAICA_CITRUS_ICED_TEA.jpg",
+  "title": "File:A glass of hibiscus tea 01.jpg",
+  "license": "CC BY 2.0"
+ },
+ "5": {
+  "key": "HIBISCUS MINT FIZZ",
+  "query": "(reused from Jamaica Citrus Iced Tea photo)",
+  "file": "05_HIBISCUS_MINT_FIZZ.jpg",
+  "title": "File:A glass of hibiscus tea 01.jpg",
+  "license": "CC BY 2.0"
+ },
+ "6": {
+  "key": "PASSION MINT FIZZ",
+  "query": "passion fruit juice glass",
+  "file": "06_PASSION_MINT_FIZZ.jpg",
+  "title": "File:Cocktail of passion fruit juice and watermelon juice in a glass.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "7": {
+  "key": "PINEAPPLE CHERRY LIMEADE",
+  "query": "pineapple juice glass",
+  "file": "07_PINEAPPLE_CHERRY_LIMEADE.jpg",
+  "title": "File:Pineapple Juice in Glass Jar.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "8": {
+  "key": "CITRUS SPARKLER",
+  "query": "lemon lime soda glass",
+  "file": "08_CITRUS_SPARKLER.jpg",
+  "title": "File:Lemon lime soda.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "9": {
+  "key": "TROPICAL GINGER COOLER",
+  "query": "ginger ale glass",
+  "file": "09_TROPICAL_GINGER_COOLER.jpg",
+  "title": "File:Ginger ale bottles.jpg",
+  "license": "CC BY-SA 2.0"
+ },
+ "10": {
+  "key": "LIMONADAS_Strawberry",
+  "query": "strawberry lemonade glass",
+  "file": "10_LIMONADAS_Strawberry.jpg",
+  "title": "File:Lemonade with strawberry.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "11": {
+  "key": "LIMONADAS_Raspberry",
+  "query": "raspberry lemonade glass",
+  "file": "11_LIMONADAS_Raspberry.jpg",
+  "title": "File:2020-03-05 19 58 16 A glass of raspberry lemonade at the Applebee's in Fair Lakes, Fairfax County, Virginia.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "12": {
+  "key": "LIMONADAS_Tradicional",
+  "query": "glass of lemonade with ice photo",
+  "file": "12_LIMONADAS_Tradicional.jpg",
+  "title": "File:Basil lemonade (3609257528).jpg",
+  "license": "CC BY-SA 2.0"
+ },
+ "13": {
+  "key": "LIMONADAS_Cucumber",
+  "query": "cucumber slice water glass",
+  "file": "13_LIMONADAS_Cucumber.jpg",
+  "title": "File:Cucumber Lemonade 1 2017-07-20.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "14": {
+  "key": "LIMONADAS_Grapefruit",
+  "query": "grapefruit juice glass pink",
+  "file": "14_LIMONADAS_Grapefruit.jpg",
+  "title": "File:Self-made gin pink grapefruit long drink.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "15": {
+  "key": "STRAWBERRY FRUIT SMOOTHIE",
+  "query": "strawberry smoothie glass",
+  "file": "15_STRAWBERRY_FRUIT_SMOOTHIE.jpg",
+  "title": "File:Glass of strawberry smoothie (6828826294).jpg",
+  "license": "CC BY 2.0"
+ },
+ "16": {
+  "key": "TROPICAL SMOOTHIE",
+  "query": "fruit smoothie glass",
+  "file": "16_TROPICAL_SMOOTHIE.jpg",
+  "title": "File:Fresh fruit smoothie being poured into a glass.jpg",
+  "license": "CC BY 2.0"
+ },
+ "17": {
+  "key": "FROZEN ICED MANGO",
+  "query": "mango smoothie drink",
+  "file": "17_FROZEN_ICED_MANGO.jpg",
+  "title": "File:Mango Smoothie, Petra Restaurant, 2026 (01).jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "18": {
+  "key": "NARANJADA",
+  "query": "orangeade glass orange drink",
+  "file": "18_NARANJADA.jpg",
+  "title": "File:Orangeade.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "19": {
+  "key": "ARNOLD PALMER",
+  "query": "iced tea glass lemon slice",
+  "file": "19_ARNOLD_PALMER.jpg",
+  "title": "File:Iced Tea with Lemon, First Watch, Melbourne, Florida.jpg",
+  "license": "CC BY 4.0"
+ },
+ "20": {
+  "key": "REFRESCOS",
+  "query": "soft drink glass ice cubes",
+  "file": "20_REFRESCOS.jpg",
+  "title": "File:Glass of Cola.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "21": {
+  "key": "REFRESCOS DE LATA",
+  "query": "soda can",
+  "file": "21_REFRESCOS_DE_LATA.jpg",
+  "title": "File:Can of Diet Sierra Mist lemon-lime soda, 2011.jpg",
+  "license": "CC0"
+ },
+ "22": {
+  "key": "TOPO CHICO",
+  "query": "sparkling mineral water bottle",
+  "file": "22_TOPO_CHICO.jpg",
+  "title": "File:Acquissima Passion natural sparkling mineral water.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "23": {
+  "key": "AGUA EMBOTELLADA CIEL",
+  "query": "plastic water bottle",
+  "file": "23_AGUA_EMBOTELLADA_CIEL.jpg",
+  "title": "File:Water bottle (13779).jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "24": {
+  "key": "AGUA MINERALIZADA CIEL",
+  "query": "sparkling water glass",
+  "file": "24_AGUA_MINERALIZADA_CIEL.jpg",
+  "title": "File:Sparkling Water with Mint in Glass Cup.jpg",
+  "license": "CC BY 2.0"
+ },
+ "25": {
+  "key": "JUGO NATURAL DE NARANJA",
+  "query": "fresh orange juice glass",
+  "file": "25_JUGO_NATURAL_DE_NARANJA.jpg",
+  "title": "File:Glass of Fresh Orange Juice.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "26": {
+  "key": "TE HELADO NEGRO FRESCO",
+  "query": "glass of iced tea lemon",
+  "file": "26_TE_HELADO_NEGRO_FRESCO.jpg",
+  "title": "File:Pitcher and glass of iced tea - Evan Swigart.jpg",
+  "license": "CC BY 2.0"
+ },
+ "27": {
+  "key": "JUGO DE MANZANA FRIO",
+  "query": "glass of apple juice",
+  "file": "27_JUGO_DE_MANZANA_FRIO.jpg",
+  "title": "File:Apple juice glass.jpg",
+  "license": "CC BY 4.0"
+ },
+ "28": {
+  "key": "CAFE LATTE",
+  "query": "caffe latte art cup",
+  "file": "28_CAFE_LATTE.jpg",
+  "title": "File:Caffe Latte cup.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "29": {
+  "key": "CAPPUCCINO",
+  "query": "cappuccino cup foam art",
+  "file": "29_CAPPUCCINO.jpg",
+  "title": "File:Cappuccino latte art 2006-04-14.jpg",
+  "license": "CC BY-SA 2.5"
+ },
+ "30": {
+  "key": "CAFE MOCHA",
+  "query": "cafe mocha whipped cream",
+  "file": "30_CAFE_MOCHA.jpg",
+  "title": "File:Mocha with chocolate syrup flower.JPG",
+  "license": "CC BY-SA 3.0"
+ },
+ "31": {
+  "key": "ESPRESSO",
+  "query": "espresso shot cup",
+  "file": "31_ESPRESSO.jpg",
+  "title": "File:Espresso single shot coffee.jpg",
+  "license": "Public domain"
+ },
+ "32": {
+  "key": "ESPRESSO AMERICANO",
+  "query": "black coffee cup americano",
+  "file": "32_ESPRESSO_AMERICANO.jpg",
+  "title": "File:Morning black American coffee.jpg",
+  "license": "CC BY 4.0"
+ },
+ "33": {
+  "key": "CARAMEL ROYALE MACCHIATO",
+  "query": "caramel latte cup",
+  "file": "33_CARAMEL_ROYALE_MACCHIATO.jpg",
+  "title": "File:Latte with caramel in Berkeley.JPG",
+  "license": "CC BY-SA 4.0"
+ },
+ "34": {
+  "key": "FACTORY HOT CHOCOLATE",
+  "query": "hot chocolate mug whipped cream",
+  "file": "34_FACTORY_HOT_CHOCOLATE.jpg",
+  "title": "File:Hot chocolate mug with whipped cream.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "35": {
+  "key": "CAFE AMERICANO",
+  "query": "black coffee cup",
+  "file": "35_CAFE_AMERICANO.jpg",
+  "title": "File:A small cup of coffee.JPG",
+  "license": "CC BY-SA 2.0"
+ },
+ "36": {
+  "key": "TE NEGRO Y DE HIERBAS",
+  "query": "cup of hot black tea",
+  "file": "36_TE_NEGRO_Y_DE_HIERBAS.jpg",
+  "title": "File:Black Tea 3.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "37": {
+  "key": "MALTEADA_CHOCOLATE",
+  "query": "chocolate milkshake glass",
+  "file": "37_MALTEADA_CHOCOLATE.jpg",
+  "title": "File:GLASS OF HAPPINESS.jpg",
+  "license": "CC0"
+ },
+ "38": {
+  "key": "MALTEADA_VAINILLA",
+  "query": "vanilla milkshake glass",
+  "file": "38_MALTEADA_VAINILLA.jpg",
+  "title": "File:Vanilla milkshake at Lunchbox Laboratories.jpg",
+  "license": "CC BY 2.0"
+ },
+ "39": {
+  "key": "MALTEADA_FRESA",
+  "query": "strawberry milkshake glass",
+  "file": "39_MALTEADA_FRESA.jpg",
+  "title": "File:Strawberry milk shake in cola glass.jpg",
+  "license": "CC0"
+ },
+ "40": {
+  "key": "OREO MILKSHAKE",
+  "query": "oreo milkshake",
+  "file": "40_OREO_MILKSHAKE.jpg",
+  "title": "File:Oreo milkshake - Creperie Doux Sourire 2025-05-03.jpg",
+  "license": "CC0"
+ }
+}
