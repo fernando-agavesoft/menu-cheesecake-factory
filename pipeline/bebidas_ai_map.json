@@ -1,0 +1,207 @@
+{
+ "0": {
+  "key": "COCONUT LIMEADE",
+  "subject": "A tall glass of pale coconut limeade with lime wedges and shredded coconut on top, tropical drink",
+  "file": "00_COCONUT_LIMEADE.jpg"
+ },
+ "1": {
+  "key": "SUNRISE ORANGE ICED TEA",
+  "subject": "A glass of orange-hued iced tea with ice cubes, garnished with an orange slice",
+  "file": "01_SUNRISE_ORANGE_ICED_TEA.jpg"
+ },
+ "2": {
+  "key": "PINEAPPLE PARADISE TEA",
+  "subject": "A glass of golden iced tea with pineapple chunks and a sprig of mint",
+  "file": "02_PINEAPPLE_PARADISE_TEA.jpg"
+ },
+ "3": {
+  "key": "SPANISH ICED TEA",
+  "subject": "A glass of iced tea with thin apple and pear slices floating in it",
+  "file": "03_SPANISH_ICED_TEA.jpg"
+ },
+ "4": {
+  "key": "JAMAICA CITRUS ICED TEA",
+  "subject": "A glass of deep red hibiscus iced tea with ice and a lime wedge",
+  "file": "04_JAMAICA_CITRUS_ICED_TEA.jpg"
+ },
+ "5": {
+  "key": "HIBISCUS MINT FIZZ",
+  "subject": "A glass of sparkling pink hibiscus mocktail with visible bubbles and a fresh mint sprig",
+  "file": "05_HIBISCUS_MINT_FIZZ.jpg"
+ },
+ "6": {
+  "key": "PASSION MINT FIZZ",
+  "subject": "A glass of sparkling orange-pink passion fruit mocktail with a mint garnish and bubbles",
+  "file": "06_PASSION_MINT_FIZZ.jpg"
+ },
+ "7": {
+  "key": "PINEAPPLE CHERRY LIMEADE",
+  "subject": "A glass of layered pink and orange pineapple cherry limeade with a cherry on top",
+  "file": "07_PINEAPPLE_CHERRY_LIMEADE.jpg"
+ },
+ "8": {
+  "key": "CITRUS SPARKLER",
+  "subject": "A glass of sparkling citrus soda with lemon and lime wheels and visible bubbles",
+  "file": "08_CITRUS_SPARKLER.jpg"
+ },
+ "9": {
+  "key": "TROPICAL GINGER COOLER",
+  "subject": "A glass of pale tropical ginger cooler drink with mint leaves and ice",
+  "file": "09_TROPICAL_GINGER_COOLER.jpg"
+ },
+ "10": {
+  "key": "LIMONADAS_Strawberry",
+  "subject": "A glass of bright pink strawberry lemonade with fresh strawberry slices on the rim",
+  "file": "10_LIMONADAS_Strawberry.jpg"
+ },
+ "11": {
+  "key": "LIMONADAS_Raspberry",
+  "subject": "A glass of deep red raspberry lemonade with fresh raspberries floating in it",
+  "file": "11_LIMONADAS_Raspberry.jpg"
+ },
+ "12": {
+  "key": "LIMONADAS_Tradicional",
+  "subject": "A classic glass of lemonade with a lemon wheel on the rim and mint",
+  "file": "12_LIMONADAS_Tradicional.jpg"
+ },
+ "13": {
+  "key": "LIMONADAS_Cucumber",
+  "subject": "A glass of pale green cucumber lemonade with thin cucumber slices and mint",
+  "file": "13_LIMONADAS_Cucumber.jpg"
+ },
+ "14": {
+  "key": "LIMONADAS_Grapefruit",
+  "subject": "A glass of pink grapefruit lemonade with a grapefruit wedge on the rim",
+  "file": "14_LIMONADAS_Grapefruit.jpg"
+ },
+ "15": {
+  "key": "STRAWBERRY FRUIT SMOOTHIE",
+  "subject": "A tall glass of thick pink strawberry smoothie topped with whipped cream",
+  "file": "15_STRAWBERRY_FRUIT_SMOOTHIE.jpg"
+ },
+ "16": {
+  "key": "TROPICAL SMOOTHIE",
+  "subject": "A tall glass of orange-yellow tropical mango smoothie topped with whipped cream and a pineapple wedge",
+  "file": "16_TROPICAL_SMOOTHIE.jpg"
+ },
+ "17": {
+  "key": "FROZEN ICED MANGO",
+  "subject": "A tall glass of frozen mango smoothie with a raspberry puree swirl on top",
+  "file": "17_FROZEN_ICED_MANGO.jpg"
+ },
+ "18": {
+  "key": "NARANJADA",
+  "subject": "A glass of fresh orangeade with pulp, garnished with an orange slice",
+  "file": "18_NARANJADA.jpg"
+ },
+ "19": {
+  "key": "ARNOLD PALMER",
+  "subject": "A tall glass of half iced tea half lemonade, layered amber and yellow, with a lemon slice",
+  "file": "19_ARNOLD_PALMER.jpg"
+ },
+ "20": {
+  "key": "REFRESCOS",
+  "subject": "A glass of cola soda over ice with visible carbonation bubbles",
+  "file": "20_REFRESCOS.jpg"
+ },
+ "21": {
+  "key": "REFRESCOS DE LATA",
+  "subject": "A cold soda can with condensation droplets next to a glass of ice",
+  "file": "21_REFRESCOS_DE_LATA.jpg"
+ },
+ "22": {
+  "key": "TOPO CHICO",
+  "subject": "A glass bottle of sparkling mineral water with a chilled glass of ice beside it",
+  "file": "22_TOPO_CHICO.jpg"
+ },
+ "23": {
+  "key": "AGUA EMBOTELLADA CIEL",
+  "subject": "A clear bottle of still water next to a filled glass, condensation on both",
+  "file": "23_AGUA_EMBOTELLADA_CIEL.jpg"
+ },
+ "24": {
+  "key": "AGUA MINERALIZADA CIEL",
+  "subject": "A glass of sparkling water with visible bubbles and a lime wedge on the rim",
+  "file": "24_AGUA_MINERALIZADA_CIEL.jpg"
+ },
+ "25": {
+  "key": "JUGO NATURAL DE NARANJA",
+  "subject": "A glass of fresh orange juice with pulp, condensation on the glass",
+  "file": "25_JUGO_NATURAL_DE_NARANJA.jpg"
+ },
+ "26": {
+  "key": "TE HELADO NEGRO FRESCO",
+  "subject": "A pitcher and a glass of fresh black iced tea with lemon slices",
+  "file": "26_TE_HELADO_NEGRO_FRESCO.jpg"
+ },
+ "27": {
+  "key": "JUGO DE MANZANA FRIO",
+  "subject": "A glass of cold golden apple juice with condensation on the glass",
+  "file": "27_JUGO_DE_MANZANA_FRIO.jpg"
+ },
+ "28": {
+  "key": "CAFE LATTE",
+  "subject": "A caffe latte in a white ceramic cup with delicate latte art foam",
+  "file": "28_CAFE_LATTE.jpg"
+ },
+ "29": {
+  "key": "CAPPUCCINO",
+  "subject": "A cappuccino in a white ceramic cup with thick foam on a saucer",
+  "file": "29_CAPPUCCINO.jpg"
+ },
+ "30": {
+  "key": "CAFE MOCHA",
+  "subject": "A cafe mocha in a glass mug topped with whipped cream and chocolate drizzle",
+  "file": "30_CAFE_MOCHA.jpg"
+ },
+ "31": {
+  "key": "ESPRESSO",
+  "subject": "A single shot of espresso in a small white cup with golden crema on top",
+  "file": "31_ESPRESSO.jpg"
+ },
+ "32": {
+  "key": "ESPRESSO AMERICANO",
+  "subject": "A white cup of black americano coffee with gentle steam rising",
+  "file": "32_ESPRESSO_AMERICANO.jpg"
+ },
+ "33": {
+  "key": "CARAMEL ROYALE MACCHIATO",
+  "subject": "A caramel macchiato in a clear glass cup with layered caramel drizzle",
+  "file": "33_CARAMEL_ROYALE_MACCHIATO.jpg"
+ },
+ "34": {
+  "key": "FACTORY HOT CHOCOLATE",
+  "subject": "A mug of rich hot chocolate topped with a generous swirl of whipped cream",
+  "file": "34_FACTORY_HOT_CHOCOLATE.jpg"
+ },
+ "35": {
+  "key": "CAFE AMERICANO",
+  "subject": "A small white cup of black coffee with gentle steam",
+  "file": "35_CAFE_AMERICANO.jpg"
+ },
+ "36": {
+  "key": "TE NEGRO Y DE HIERBAS",
+  "subject": "A white cup of hot black tea with steam rising, a tea bag string visible",
+  "file": "36_TE_NEGRO_Y_DE_HIERBAS.jpg"
+ },
+ "37": {
+  "key": "MALTEADA_CHOCOLATE",
+  "subject": "A tall fountain glass chocolate milkshake topped with whipped cream and chocolate drizzle",
+  "file": "37_MALTEADA_CHOCOLATE.jpg"
+ },
+ "38": {
+  "key": "MALTEADA_VAINILLA",
+  "subject": "A tall fountain glass vanilla milkshake topped with a swirl of whipped cream",
+  "file": "38_MALTEADA_VAINILLA.jpg"
+ },
+ "39": {
+  "key": "MALTEADA_FRESA",
+  "subject": "A tall fountain glass pink strawberry milkshake topped with whipped cream and a strawberry",
+  "file": "39_MALTEADA_FRESA.jpg"
+ },
+ "40": {
+  "key": "OREO MILKSHAKE",
+  "subject": "A tall fountain glass Oreo cookies and cream milkshake topped with whipped cream and cookie crumbs",
+  "file": "40_OREO_MILKSHAKE.jpg"
+ }
+}

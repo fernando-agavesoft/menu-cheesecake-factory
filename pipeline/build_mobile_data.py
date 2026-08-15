@@ -140,12 +140,12 @@ def encode_image(url, max_w=520):
     IMG_CACHE[url] = uri
     return uri
 
-# All non-alcoholic drinks from bebidas.json are included (no curation) — each row got a
-# hand-picked, freely-licensed representative photo from Wikimedia Commons (see
-# fetch_drink_photos*.py), mapped here by the row's index in bebidas.json.
-with open(os.path.join(BASE, "bebidas_photo_map.json"), encoding="utf-8") as f:
+# All non-alcoholic drinks from bebidas.json are included (no curation) — each row got an
+# AI-generated photo (Pollinations.ai, see generate_drink_photos.py) styled after Cheesecake
+# Factory's own commercial food-photography aesthetic, mapped by the row's index in bebidas.json.
+with open(os.path.join(BASE, "bebidas_ai_map.json"), encoding="utf-8") as f:
     _bebidas_photo_map = json.load(f)
-BEBIDAS_IMAGE_DIR = os.path.join(IMG_DIR, "bebidas")
+BEBIDAS_IMAGE_DIR = os.path.join(IMG_DIR, "bebidas_ai")
 
 CATS = [
     ("huevos", "huevos.json", "Huevos y Omelettes", "Para arrancar el dia"),
